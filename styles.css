@@ -3,13 +3,9 @@
 @media(min-width:1500px){.hero{min-height:760px}.portrait-frame{height:540px}}
 @media(max-width:900px){.section-shell{width:calc(100% - 64px)}.site-header{padding-inline:32px}.site-header nav{gap:20px}.hero{gap:25px;min-height:610px}.hero h1{font-size:40px;letter-spacing:1px}.portrait-frame{height:430px}.portrait-caption{margin-left:-20px;padding:16px;font-size:12px}.hero-visual{padding-right:22px}.section-heading{display:block}.section-heading>p{margin-top:16px}.doctor-layout,.contact{gap:40px}.doctor-details{padding-left:30px}.treatment-list{column-gap:28px}.treatment-item{gap:12px}.treatment-item h3{font-size:15px}.intro-strip{gap:45px}}
 @media(max-width:600px){html{scroll-padding-top:20px}.section-shell{width:calc(100% - 40px)}.preview-note{font-size:9px;letter-spacing:1px}.site-header{padding:18px 20px;min-height:85px}.brand-en{font-size:25px}.brand-zh{font-size:9px;letter-spacing:2.5px}.site-header nav{gap:16px;font-size:11px;letter-spacing:0}.nav-contact{padding:7px 10px}.nav-contact span{display:none}.site-header nav>a:nth-child(2){display:none}.hero{grid-template-columns:1fr;gap:42px;padding-block:43px 40px}.hero h1{font-size:42px;margin:20px 0}.hero-description{font-size:13px;max-width:290px}.hero .button{margin-top:24px}.hero-footnote{display:none}.hero-visual{max-width:380px;width:100%;margin:auto;padding-left:17px;padding-right:24px}.portrait-frame{height:395px}.portrait-caption{margin-left:-15px;max-width:285px;padding:18px 20px;font-size:13px}.vertical-caption{top:115px;font-size:8px}.intro-strip{gap:19px;font-size:12px;letter-spacing:1px;padding:20px 10px}.intro-strip i{font-size:13px}.treatments{padding-block:60px}h2{font-size:29px;letter-spacing:1px}.eyebrow{font-size:9px;letter-spacing:2px}.section-heading>p{font-size:12px}.filters{margin:25px 0;gap:8px}.filters button{font-size:11px;padding:6px 15px}.treatment-list{grid-template-columns:1fr}.treatment-item{padding:18px 0;gap:20px}.treatment-item h3{font-size:16px}.treatment-note{font-size:10px}.doctor-layout{grid-template-columns:1fr;gap:30px;padding-block:50px}.doctor-title-block h2{margin-top:15px}.doctor-signature{font-size:44px;margin-top:14px}.doctor-details{padding-left:20px}.doctor-details h3{font-size:29px}.doctor-details li{font-size:12px}.contact{grid-template-columns:1fr;gap:24px;padding-block:60px}.contact-row{grid-template-columns:78px 1fr;gap:12px;padding-block:20px}.contact-row p{font-size:13px}.footer-inner{align-items:flex-start;gap:18px}.footer-inner img{width:105px}.footer-inner p{font-size:9px}.footer-end{max-width:180px}.footer-end>a{font-size:11px}}
-/* Distinct actions: pastel lavender for treatments, LINE green for booking. */
+/* Pastel lavender for the primary treatment action. */
 .hero .primary{background:#ead5ed;color:#61456e}
 .hero .primary:hover{background:#e0c3e5;color:#52375f}
-#line-link{position:relative;justify-content:center;gap:8px;min-height:50px;padding:12px 20px;border-radius:21px;background:#06c755;color:#073b1c;box-shadow:0 7px 18px #06c7551a;font-weight:500}
-#line-link::after{content:"";position:absolute;left:20px;bottom:-12px;width:18px;height:16px;background:inherit;clip-path:polygon(22% 0,100% 0,0 100%);pointer-events:none}
-#line-link .line-brand{font-family:Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:.3px}
-#line-link:hover{background:#05b34c;color:#052e16}
 /* Qualifications span the section instead of being confined beside the title. */
 .doctor-layout{grid-template-columns:minmax(220px,.65fr) minmax(0,1.35fr);gap:32px 56px}
 .doctor-details{min-width:0;padding-left:36px;align-self:center}
@@ -71,17 +67,18 @@ body{background:radial-gradient(ellipse 100% 760px at 100% 100px,#d8c6e59e,trans
 .contact-details{align-self:center;padding:10px 24px 20px;border:1px solid #d7c7e180;border-radius:24px;background:linear-gradient(140deg,#fffcffb3,#f8f2fc80);box-shadow:0 16px 45px #7e5b9410}
 .contact-row{grid-template-columns:76px minmax(0,1fr);gap:16px;border-bottom-color:#d7c7e180}
 .contact-row:last-child{border-bottom:0;padding-bottom:6px}
-.instagram-link{display:flex;align-items:center;gap:14px;width:fit-content;max-width:100%;min-height:64px;margin-top:34px;padding:12px 16px;border:1px solid #cdb6dc;border-radius:14px;background:#fffaff66;color:#75518b;transition:background .2s,border-color .2s}
-.instagram-link:hover{background:#fffaff;border-color:#a58ab8}
-.social-icon{display:block;width:25px;height:25px;flex:0 0 auto}
-.instagram-link strong{display:block;font-size:14px;font-weight:500;letter-spacing:.5px}
-.instagram-link small{display:block;font-size:11px;color:#76617f;line-height:1.7}
-.social-arrow{margin-left:8px;font-size:17px}
+/* Matching social entries; brand colors remain in the original icons. */
+.social-link{display:flex;align-items:center;gap:16px;width:180px;max-width:100%;min-height:70px;margin-top:25px;padding:12px 8px 14px 0;border-bottom:1px solid #cdb6dc;color:#75518b;transition:color .2s,border-color .2s}
+.social-link ~ .social-link{margin-top:12px}
+.social-link:hover,.social-link:focus-visible{color:#503762;border-bottom-color:#8b68a0}
+.social-icon{display:block;width:40px;height:40px;flex:0 0 auto;object-fit:contain;mix-blend-mode:normal}
+.social-link strong{display:block;font-size:14px;font-weight:500;letter-spacing:1px}
+.social-link small{display:block;margin-top:2px;font-size:12px;color:inherit;letter-spacing:.5px;line-height:1.7}
 footer{background:linear-gradient(110deg,#e8dceb,#f0e7f2 55%,#e2d6eb);border-top-color:#c7b3d24d}
 .footer-links{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px 22px;color:var(--purple);font-size:12px}
 .footer-links a{display:inline-flex;align-items:center;gap:7px;min-height:32px}
 .footer-links a:hover{color:#503762}
-.footer-links .social-icon{width:16px;height:16px}
+.footer-links .social-icon{width:20px;height:20px;mix-blend-mode:normal}
 @media(max-width:600px){
   body{background:radial-gradient(ellipse 150% 700px at 100% 120px,#d8c6e58c,transparent 75%),linear-gradient(180deg,#faf5fc,#f3eaf7 35%,#f9f4fb 65%,#eee4f5)}
   .nav-contact{padding-inline:12px}
@@ -89,7 +86,6 @@ footer{background:linear-gradient(110deg,#e8dceb,#f0e7f2 55%,#e2d6eb);border-top
   .treatment-item{padding-inline:4px}
   .contact-details{padding:4px 14px 14px;border-radius:18px}
   .contact-row{grid-template-columns:70px minmax(0,1fr);gap:10px}
-  .instagram-link{gap:12px;padding:12px 14px}
   .footer-links{gap:8px 14px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.butterfly--treatments.is-visible,.butterfly--treatments.is-visible::before{animation:none}}

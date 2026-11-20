@@ -40,3 +40,9 @@
 - 已移除網站的提案預覽與資料待確認提示。
 
 Git 遠端儲存庫為 `https://github.com/alumihumisang/drsu-clinic.git`。本機修改需 commit 並 push 後，才會觸發已設定的 GitHub Pages 發布。
+
+## 社群圖示
+
+`assets/line-app.png` 為 [LINE 官方品牌資源頁](https://www.line.me/en/logo) 提供的 `LINE_APP_iOS.zip` 內之 `LINE_APP_iOS.png` 原檔，未重新繪製或變色。網頁以 40 × 40 CSS px 顯示，保留圖示周圍空間，不對圖示加動畫或特效。商標權屬 LY Corporation，使用時須遵循官方品牌規範。
+
+`assets/instagram-glyph.png` 取自 [Meta 官方 Instagram 品牌資源頁](https://www.meta.com/brand/resources/instagram/instagram-brand/) 於 2026-11-20 提供的 `IG_brand_asset_pack_2023.zip`，來源檔案為 `01 Static Glyph/01 Gradient Glyph/Instagram_Glyph_Gradient.png`。僅等比例縮小至 128 × 128，保留官方色彩與造型；商標權屬 Instagram / Meta，使用時須遵循官方品牌規範。
