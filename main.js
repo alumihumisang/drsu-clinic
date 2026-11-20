@@ -46,6 +46,8 @@
   const hasLine = setExternalLink('line-link', content.lineUrl);
   byId('booking-pending').hidden = hasLine || Boolean(content.phone);
   setExternalLink('map-link', content.mapUrl);
+  setExternalLink('instagram-link', content.instagramUrl);
+  setExternalLink('instagram-footer', content.instagramUrl);
   if (content.notice.trim()) {
     byId('notice-text').textContent = content.notice;
     byId('notice').hidden = false;

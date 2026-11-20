@@ -47,4 +47,49 @@
 @keyframes butterfly-drift{0%,100%{transform:translate(0,0) rotate(-12deg)}50%{transform:translate(2px,-4px) rotate(-9deg)}}
 @keyframes butterfly-flutter{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.9)}}
 @media(max-width:600px){.butterfly--treatments{width:42px;height:40px;right:8px;top:-22px}}
+/* Soft lavender atmosphere, warm highlights and restrained section accents. */
+body{background:radial-gradient(ellipse 100% 760px at 100% 100px,#d8c6e59e,transparent 72%),linear-gradient(180deg,#fcf8fc 0%,#f3eaf7 28%,#faf7fb 60%,#eee4f5 100%)}
+.site-header{background:#fcf8fbbf;border-bottom-color:#d8c8e260;backdrop-filter:blur(12px)}
+.brand-en{color:#5e496c}
+.nav-contact{background:#ffffff66;border-color:#d4c3de;border-radius:24px}
+.hero .eyebrow{display:flex;align-items:center;gap:12px}
+.hero .eyebrow::before{content:"";width:32px;height:1px;background:linear-gradient(90deg,#a58cb7,#a58cb733)}
+.hero .primary{border-radius:8px;background:linear-gradient(120deg,#ead5ed,#e1cfe9);box-shadow:0 8px 22px #87689c14}
+.hero .primary:hover{background:linear-gradient(120deg,#e0c3e5,#d8bfe2)}
+.hero-footnote{padding-left:16px;border-left:1px solid #baa4c8}
+.intro-strip{background:linear-gradient(100deg,#e1d4ec,#f5eef8 50%,#e3d6ec);border-block:1px solid #bba4cc40;color:#6c547b}
+.treatments .section-heading{padding-bottom:26px;border-bottom:1px solid #d5c4df80}
+.filters button{background:#fffcff70}
+.filters button[aria-pressed="true"]{background:var(--purple)}
+.treatment-item{padding-inline:12px;border-top-color:#d5c4dfb3;transition:background .2s}
+.treatment-item:hover{background:#fffcff80}
+.treatment-item>a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;flex-shrink:0;border:1px solid #d4c3df;border-radius:50%;padding:0;font-size:17px;background:#fffcff66}
+.doctor-section{background:radial-gradient(ellipse at 12% 10%,#fcf8ff99,transparent 58%),linear-gradient(125deg,#e9dff1,#f1e8f5 55%,#ded1e8);border-block-color:#cbb6d84d}
+.doctor-details{border-left-color:#baa4c780}
+.doctor-signature{color:#9a7fab}
+#credentials li{border-bottom-color:#baa4c759}
+.contact-details{align-self:center;padding:10px 24px 20px;border:1px solid #d7c7e180;border-radius:24px;background:linear-gradient(140deg,#fffcffb3,#f8f2fc80);box-shadow:0 16px 45px #7e5b9410}
+.contact-row{grid-template-columns:76px minmax(0,1fr);gap:16px;border-bottom-color:#d7c7e180}
+.contact-row:last-child{border-bottom:0;padding-bottom:6px}
+.instagram-link{display:flex;align-items:center;gap:14px;width:fit-content;max-width:100%;min-height:64px;margin-top:34px;padding:12px 16px;border:1px solid #cdb6dc;border-radius:14px;background:#fffaff66;color:#75518b;transition:background .2s,border-color .2s}
+.instagram-link:hover{background:#fffaff;border-color:#a58ab8}
+.social-icon{display:block;width:25px;height:25px;flex:0 0 auto}
+.instagram-link strong{display:block;font-size:14px;font-weight:500;letter-spacing:.5px}
+.instagram-link small{display:block;font-size:11px;color:#76617f;line-height:1.7}
+.social-arrow{margin-left:8px;font-size:17px}
+footer{background:linear-gradient(110deg,#e8dceb,#f0e7f2 55%,#e2d6eb);border-top-color:#c7b3d24d}
+.footer-links{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px 22px;color:var(--purple);font-size:12px}
+.footer-links a{display:inline-flex;align-items:center;gap:7px;min-height:32px}
+.footer-links a:hover{color:#503762}
+.footer-links .social-icon{width:16px;height:16px}
+@media(max-width:600px){
+  body{background:radial-gradient(ellipse 150% 700px at 100% 120px,#d8c6e58c,transparent 75%),linear-gradient(180deg,#faf5fc,#f3eaf7 35%,#f9f4fb 65%,#eee4f5)}
+  .nav-contact{padding-inline:12px}
+  .treatments .section-heading{padding-bottom:20px}
+  .treatment-item{padding-inline:4px}
+  .contact-details{padding:4px 14px 14px;border-radius:18px}
+  .contact-row{grid-template-columns:70px minmax(0,1fr);gap:10px}
+  .instagram-link{gap:12px;padding:12px 14px}
+  .footer-links{gap:8px 14px;font-size:11px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.butterfly--treatments.is-visible,.butterfly--treatments.is-visible::before{animation:none}}

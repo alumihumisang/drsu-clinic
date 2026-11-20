@@ -1,6 +1,6 @@
 # 電眼美人診所｜一頁式網站
 
-淡紫色與暖白色的響應式網站，使用原生 HTML、CSS、JavaScript，無須安裝套件或執行建置。
+淡紫色與暖白色漸層的響應式網站，搭配柔和光暈、葉枝照片框與輕柔蝴蝶動態。使用原生 HTML、CSS、JavaScript，無須安裝套件或執行建置。
 
 ## 預覽
 
@@ -8,7 +8,7 @@
 
 ## 更新內容
 
-修改 `content.js`：診所名稱、首頁標語、院長資訊、電話、地址、門診時間、官方 LINE、地圖連結、公告與療程清單。`notice` 留白時不顯示公告；未提供聯絡資訊時顯示待補，不會產生假的預約連結。
+修改 `content.js`：診所名稱、首頁標語、院長資訊、電話、地址、門診時間、官方 LINE、Instagram、地圖連結、公告與療程清單。`instagramUrl` 同時控制聯絡區與頁尾的 Instagram 連結；留白時會隱藏這兩個入口。`notice` 留白時不顯示公告；未提供聯絡資訊時顯示待補，不會產生假的預約連結。
 
 圖片來源為工作資料夾內提供的照片。Logo 與院長照片由 `content.js` 指定：`doctorImage` 為首頁全身照 `S__29081620_0.jpg`，`doctorAvatar` 為認識院長區的小頭像 `dr形像照.jpg`，發布時請一併上傳兩張圖片。學經歷依 `S__29081619_0.jpg` 轉錄共 16 項；頁面稱呼使用「院長」，資歷中的「主治醫師」「專科醫師」等正式職稱保留照片原文。
 
@@ -16,7 +16,7 @@
 
 ## 放上 GitHub Pages
 
-1. 將 `index.html`、`styles.css`、`content.js`、`main.js`、`.nojekyll` 與網站引用的圖片放進 GitHub 儲存庫根目錄。使用 GitHub Free 時通常需要公開儲存庫；不要上傳病患或其他非公開資料。
+1. 將 `index.html`、`styles.css`、`content.js`、`main.js`、`.nojekyll`、`assets/` 資料夾與網站引用的圖片放進 GitHub 儲存庫根目錄。使用 GitHub Free 時通常需要公開儲存庫；不要上傳病患或其他非公開資料。
 2. 在儲存庫 Settings → Pages → Build and deployment 選擇 Deploy from a branch，選擇 `main` 與 `/ (root)`，儲存。
 3. 發布完成後，依 GitHub 顯示的網址開啟。一般專案網址為 `https://帳號.github.io/儲存庫名稱/`。
 4. 日後編輯 `content.js` 並提交到同一分支，Pages 會重新發布。
@@ -33,7 +33,7 @@
 
 ## 目前內容與後續更新
 
-- 電話、地址、地圖與官方 LINE 已依提供資訊設定完成。
+- 電話、地址、地圖、官方 LINE 與 Instagram（`https://www.instagram.com/drsu3013/`）已依提供資訊設定完成。
 - 門診時間為星期三～星期五 12:00–20:00；星期六 12:00–18:00，隔週看診。採全預約制，未設定單雙週或特定日期。
 - 院長學經歷依提供照片補齊；10 項療程名稱依使用者確認的文字原樣保留。
 - 本版療程只列名稱與分類；療程詳細介紹待診所提供或審核。
