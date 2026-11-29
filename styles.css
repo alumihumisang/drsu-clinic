@@ -52,7 +52,7 @@ body{background:
   radial-gradient(ellipse 85% 800px at 0% 40%,#efd2e16b 0%,#f4e2eb26 48%,transparent 84%),
   radial-gradient(ellipse 100% 900px at 100% 90%,#dac5e875 0%,#e8daf033 45%,transparent 84%),
   linear-gradient(180deg,#fffaf5 0%,#f1e6f6 25%,#fbf3f8 48%,#eee3f4 73%,#f8edf3 100%)}
-.site-header{background:#fcf8fbbf;border-bottom-color:#d8c8e260;backdrop-filter:blur(12px)}
+.site-header{background:#fcf8fbbf;border-bottom:0;backdrop-filter:blur(12px)}
 .brand-en{color:#5e496c}
 .nav-contact{background:#ffffff66;border-color:#d4c3de;border-radius:24px}
 .hero .eyebrow{display:flex;align-items:center;gap:12px}
@@ -60,16 +60,22 @@ body{background:
 .hero .primary{border-radius:8px;background:linear-gradient(120deg,#ead5ed,#e1cfe9);box-shadow:0 8px 22px #87689c14}
 .hero .primary:hover{background:linear-gradient(120deg,#e0c3e5,#d8bfe2)}
 .hero-footnote{padding-left:16px;border-left:1px solid #baa4c8}
-.intro-strip{background:linear-gradient(105deg,#e4d5ee,#f8edf5 48%,#ead9f0);border-block:1px solid #bba4cc40;color:#6c547b}
-.treatments .section-heading{padding-bottom:26px;border-bottom:1px solid #d5c4df80}
+.intro-strip{background:linear-gradient(105deg,#e4d5ee,#f8edf5 48%,#ead9f0);border-block:0;color:#6c547b}
+.treatments .section-heading{padding-bottom:26px;border-bottom:0}
 .filters button{background:#fffcff70}
 .filters button[aria-pressed="true"]{background:var(--purple)}
 .treatment-item{padding-inline:12px;border-top-color:#d5c4dfb3;transition:background .2s}
 .treatment-item:hover{background:#fffcff80}
 .treatment-item>a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;flex-shrink:0;border:1px solid #d4c3df;border-radius:50%;padding:0;font-size:17px;background:#fffcff66}
-.doctor-section{background:radial-gradient(ellipse at 10% 5%,#fffbf5b3,transparent 78%),radial-gradient(ellipse at 95% 90%,#ddc9e960 0%,#e8d9ef26 45%,transparent 82%),linear-gradient(120deg,#e9ddef,#f5e9f4 50%,#e8d8f0);border-block-color:#cbb6d84d}
+.doctor-section{background:
+  radial-gradient(ellipse 65% 44% at 24% 42%,#fffaf4cc 0%,#fffaf452 48%,transparent 100%),
+  radial-gradient(ellipse 60% 46% at 80% 54%,#dcc6eb85 0%,#e6d7ef38 52%,transparent 100%),
+  radial-gradient(ellipse 75% 45% at 45% 55%,#f2dce84d 0%,transparent 100%);border-block:0}
+.doctor-title-block>.eyebrow{display:flex;align-items:center;gap:14px}
+.doctor-title-block>.eyebrow::before{content:"";width:36px;height:1px;flex-shrink:0;background:linear-gradient(90deg,#aa8cbd,transparent)}
 .doctor-details{border-left-color:#baa4c780}
-.doctor-signature{color:#9a7fab}
+.doctor-signature{color:#9a7fab;display:flex;align-items:center;gap:24px}
+.doctor-signature::after{content:"";display:block;width:90px;max-width:25%;height:1px;background:#aa8dbb;opacity:.45;pointer-events:none}
 #credentials li{border-bottom-color:#baa4c759}
 .contact-details{align-self:center;padding:10px 24px 20px;border:1px solid #d7c7e180;border-radius:24px;background:linear-gradient(140deg,#fffcffb3,#f8f2fc80);box-shadow:0 16px 45px #7e5b9410}
 .contact-row{grid-template-columns:76px minmax(0,1fr);gap:16px;border-bottom-color:#d7c7e180}
@@ -81,7 +87,7 @@ body{background:
 .social-icon{display:block;width:40px;height:40px;flex:0 0 auto;object-fit:contain;mix-blend-mode:normal}
 .social-link strong{display:block;font-size:14px;font-weight:500;letter-spacing:1px}
 .social-link small{display:block;margin-top:2px;font-size:12px;color:inherit;letter-spacing:.5px;line-height:1.7}
-footer{background:linear-gradient(110deg,#eaddf0,#f3e6ed 48%,#e5d5ed);border-top-color:#c7b3d24d}
+footer{background:transparent;border-top:0}
 .footer-links{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px 22px;color:var(--purple);font-size:12px}
 .footer-links a{display:inline-flex;align-items:center;gap:7px;min-height:32px}
 .footer-links a:hover{color:#503762}
@@ -101,28 +107,24 @@ footer{background:linear-gradient(110deg,#eaddf0,#f3e6ed 48%,#e5d5ed);border-top
 }
 /* Quiet ripples and scattered botanical details. */
 .hero,.treatments,.doctor-section,.contact{position:relative;isolation:isolate}
-.hero::before,.hero::after,.treatments::after,.doctor-section::before,.doctor-section::after,.contact::before{content:"";position:absolute;z-index:-1;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.17;pointer-events:none;user-select:none}
-.hero::before{background-image:url("assets/background-sprig.svg");width:150px;height:62px;top:3px;right:calc((100% - 100vw)/2);transform:scaleX(-1)}
+.hero::after,.doctor-section::before,.contact::before{content:"";position:absolute;z-index:-1;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.17;pointer-events:none;user-select:none}
 .hero::after{bottom:4px;left:calc((100% - 100vw)/2)}
-.treatments::after{background-image:url("assets/background-leaf-cluster.svg");width:90px;height:76px;right:calc((100% - 100vw)/2);bottom:6px;transform:scaleX(-1)}
-.doctor-section::before{background-image:url("assets/background-sprig.svg");width:155px;height:60px;right:0;top:7px;transform:rotate(180deg);opacity:.18}
-.doctor-section::after{left:0;bottom:5px}
+.doctor-section::before{background-image:url("assets/background-sprig.svg");width:220px;height:132px;right:0;top:-28px;transform:rotate(180deg);opacity:.17}
 .contact::before{left:calc((100% - 100vw)/2);top:6px}
 .contact::after{content:"";position:absolute;z-index:-1;width:170px;height:170px;background:url("assets/background-leaves.svg") center/contain no-repeat;opacity:.22;pointer-events:none;user-select:none}
 .contact::after{right:calc((100% - 100vw)/2);bottom:8px;transform:rotate(180deg)}
-.hero::after,.doctor-section::after,.contact::before{background-image:url("assets/background-ripples.svg");background-size:contain;background-position:left top;width:320px;height:320px;opacity:.18;-webkit-mask-image:linear-gradient(90deg,#000 25%,transparent 95%);mask-image:linear-gradient(90deg,#000 25%,transparent 95%)}
+.hero::after,.contact::before{background-image:url("assets/background-ripples.svg");background-size:contain;background-position:left top;width:320px;height:320px;opacity:.18;-webkit-mask-image:linear-gradient(90deg,#000 25%,transparent 95%);mask-image:linear-gradient(90deg,#000 25%,transparent 95%)}
 .hero::after{width:350px;height:350px;opacity:.16}
-.doctor-section::after{width:280px;height:280px;opacity:.13}
 .contact::before{width:300px;height:300px;opacity:.16}
 @media(max-width:1100px){
   .contact::after{width:110px;height:110px;opacity:.19}
-  .hero::after,.doctor-section::after,.contact::before{width:240px;height:240px;opacity:.14}
+  .hero::after,.contact::before{width:240px;height:240px;opacity:.14}
 }
 @media(max-width:600px){
-  .hero::before,.doctor-section::after{display:none}
+  .doctor-signature{gap:20px}
+  .doctor-signature::after{width:72px;opacity:.4}
   .hero::after{bottom:2px}
-  .treatments::after{width:50px;height:44px;bottom:3px;opacity:.15}
-  .doctor-section::before{width:95px;height:36px;top:2px;opacity:.15}
+  .doctor-section::before{width:130px;height:78px;top:-16px;opacity:.14}
   .contact::before{top:2px}
   .hero::after,.contact::before{width:170px;height:170px;opacity:.11;background-size:contain;-webkit-mask-image:linear-gradient(90deg,#000,transparent 85%);mask-image:linear-gradient(90deg,#000,transparent 85%)}
   .contact::after{width:82px;height:50px;background-size:82px 82px;background-position:left top;opacity:.17}
