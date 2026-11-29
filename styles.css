@@ -46,12 +46,14 @@
 @keyframes butterfly-drift{0%,100%{transform:translate(0,0) rotate(var(--tilt))}50%{transform:translate(3px,-5px) rotate(calc(var(--tilt) + 3deg))}}
 @keyframes butterfly-flutter{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.9)}}
 @media(max-width:600px){.butterfly-pair{right:0;top:-37px;width:110px;height:56px}.butterfly--treatments{width:46px;height:42px;right:40px;top:9px}}
-/* Layered lavender and blush light, with warm-white space for readable copy. */
+/* Soft lavender washes with warm-white breathing room. */
 body{background:
-  radial-gradient(ellipse 100% 900px at 100% 160px,#d6bee580 0%,#e4d3ee38 45%,transparent 82%),
-  radial-gradient(ellipse 85% 800px at 0% 40%,#efd2e16b 0%,#f4e2eb26 48%,transparent 84%),
-  radial-gradient(ellipse 100% 900px at 100% 90%,#dac5e875 0%,#e8daf033 45%,transparent 84%),
-  linear-gradient(180deg,#fffaf5 0%,#f1e6f6 25%,#fbf3f8 48%,#eee3f4 73%,#f8edf3 100%)}
+  radial-gradient(ellipse 75% 620px at 100% 240px,#cdb2e15c 0%,#e0ccec26 43%,transparent 82%),
+  radial-gradient(ellipse 48% 450px at 72% 520px,#dec8e52b 0%,transparent 78%),
+  radial-gradient(ellipse 80% 720px at -10% 40%,#d6bde84d 0%,#e7d6f021 48%,transparent 85%),
+  radial-gradient(ellipse 60% 540px at 95% 70%,#ceb3e34d 0%,transparent 84%),
+  radial-gradient(ellipse 90% 760px at 15% 94%,#dcc1e538 0%,#ecddf01a 45%,transparent 86%),
+  linear-gradient(180deg,#fdfaf8 0%,#f3eaf8 28%,#fcf6fa 50%,#f1e7f7 76%,#f9f1f7 100%)}
 .site-header{background:#fcf8fbbf;border-bottom:0;backdrop-filter:blur(12px)}
 .brand-en{color:#5e496c}
 .nav-contact{background:#ffffff66;border-color:#d4c3de;border-radius:24px}
@@ -68,9 +70,9 @@ body{background:
 .treatment-item:hover{background:#fffcff80}
 .treatment-item>a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;flex-shrink:0;border:1px solid #d4c3df;border-radius:50%;padding:0;font-size:17px;background:#fffcff66}
 .doctor-section{background:
-  radial-gradient(ellipse 65% 44% at 24% 42%,#fffaf4cc 0%,#fffaf452 48%,transparent 100%),
-  radial-gradient(ellipse 60% 46% at 80% 54%,#dcc6eb85 0%,#e6d7ef38 52%,transparent 100%),
-  radial-gradient(ellipse 75% 45% at 45% 55%,#f2dce84d 0%,transparent 100%);border-block:0}
+  radial-gradient(ellipse 65% 44% at 24% 42%,#fffcf780 0%,#fffcf726 48%,transparent 100%),
+  radial-gradient(ellipse 60% 46% at 80% 54%,#d1b7e64d 0%,#e3d1ef21 52%,transparent 100%),
+  radial-gradient(ellipse 75% 45% at 45% 55%,#e6cfe32b 0%,transparent 100%);border-block:0}
 .doctor-title-block>.eyebrow{display:flex;align-items:center;gap:14px}
 .doctor-title-block>.eyebrow::before{content:"";width:36px;height:1px;flex-shrink:0;background:linear-gradient(90deg,#aa8cbd,transparent)}
 .doctor-details{border-left-color:#baa4c780}
@@ -94,10 +96,12 @@ footer{background:transparent;border-top:0}
 .footer-links .social-icon{width:20px;height:20px;mix-blend-mode:normal}
 @media(max-width:600px){
   body{background:
-    radial-gradient(ellipse 170% 850px at 110% 180px,#d6bee575 0%,#e4d3ee30 45%,transparent 84%),
-    radial-gradient(ellipse 160% 1000px at -20% 40%,#efd2e160 0%,#f4e2eb26 48%,transparent 84%),
-    radial-gradient(ellipse 170% 1000px at 110% 92%,#dac5e86b 0%,#e8daf02b 45%,transparent 84%),
-    linear-gradient(180deg,#fffaf5,#f1e6f6 27%,#fbf3f8 49%,#eee3f4 74%,#f8edf3)}
+    radial-gradient(ellipse 150% 760px at 120% 240px,#cdb2e152 0%,#e0ccec21 43%,transparent 84%),
+    radial-gradient(ellipse 110% 540px at 50% 750px,#dec8e526 0%,transparent 80%),
+    radial-gradient(ellipse 160% 1000px at -30% 40%,#d6bde845 0%,#e7d6f01a 48%,transparent 85%),
+    radial-gradient(ellipse 140% 800px at 120% 70%,#ceb3e345 0%,transparent 84%),
+    radial-gradient(ellipse 170% 1000px at -10% 94%,#dcc1e533 0%,transparent 86%),
+    linear-gradient(180deg,#fdfaf8,#f3eaf8 28%,#fcf6fa 50%,#f1e7f7 76%,#f9f1f7)}
   .nav-contact{padding-inline:12px}
   .treatments .section-heading{padding-bottom:20px}
   .treatment-item{padding-inline:4px}
@@ -107,26 +111,23 @@ footer{background:transparent;border-top:0}
 }
 /* Quiet ripples and scattered botanical details. */
 .hero,.treatments,.doctor-section,.contact{position:relative;isolation:isolate}
-.hero::after,.doctor-section::before,.contact::before{content:"";position:absolute;z-index:-1;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.17;pointer-events:none;user-select:none}
+.hero::after,.doctor-section::before{content:"";position:absolute;z-index:-1;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.17;pointer-events:none;user-select:none}
 .hero::after{bottom:4px;left:calc((100% - 100vw)/2)}
 .doctor-section::before{background-image:url("assets/background-sprig.svg");width:220px;height:132px;right:0;top:-28px;transform:rotate(180deg);opacity:.17}
-.contact::before{left:calc((100% - 100vw)/2);top:6px}
 .contact::after{content:"";position:absolute;z-index:-1;width:170px;height:170px;background:url("assets/background-leaves.svg") center/contain no-repeat;opacity:.22;pointer-events:none;user-select:none}
 .contact::after{right:calc((100% - 100vw)/2);bottom:8px;transform:rotate(180deg)}
-.hero::after,.contact::before{background-image:url("assets/background-ripples.svg");background-size:contain;background-position:left top;width:320px;height:320px;opacity:.18;-webkit-mask-image:linear-gradient(90deg,#000 25%,transparent 95%);mask-image:linear-gradient(90deg,#000 25%,transparent 95%)}
+.hero::after{background-image:url("assets/background-ripples.svg");background-size:contain;background-position:left top;width:320px;height:320px;opacity:.18;-webkit-mask-image:linear-gradient(90deg,#000 25%,transparent 95%);mask-image:linear-gradient(90deg,#000 25%,transparent 95%)}
 .hero::after{width:350px;height:350px;opacity:.16}
-.contact::before{width:300px;height:300px;opacity:.16}
 @media(max-width:1100px){
   .contact::after{width:110px;height:110px;opacity:.19}
-  .hero::after,.contact::before{width:240px;height:240px;opacity:.14}
+  .hero::after{width:240px;height:240px;opacity:.14}
 }
 @media(max-width:600px){
   .doctor-signature{gap:20px}
   .doctor-signature::after{width:72px;opacity:.4}
   .hero::after{bottom:2px}
   .doctor-section::before{width:130px;height:78px;top:-16px;opacity:.14}
-  .contact::before{top:2px}
-  .hero::after,.contact::before{width:170px;height:170px;opacity:.11;background-size:contain;-webkit-mask-image:linear-gradient(90deg,#000,transparent 85%);mask-image:linear-gradient(90deg,#000,transparent 85%)}
+  .hero::after{width:170px;height:170px;opacity:.11;background-size:contain;-webkit-mask-image:linear-gradient(90deg,#000,transparent 85%);mask-image:linear-gradient(90deg,#000,transparent 85%)}
   .contact::after{width:82px;height:50px;background-size:82px 82px;background-position:left top;opacity:.17}
   .contact::after{bottom:4px}
 }
