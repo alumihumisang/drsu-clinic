@@ -92,12 +92,12 @@
     byId('filters').append(button);
   });
   renderTreatments('全部療程');
-  // Animate the decorative butterfly only while it is visible.
-  const butterfly = document.querySelector('.butterfly--treatments');
-  if (butterfly && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Animate each decorative butterfly only while it is visible.
+  const butterflies = document.querySelectorAll('.butterfly--treatments');
+  if (butterflies.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => butterfly.classList.toggle('is-visible', entry.isIntersecting));
+      entries.forEach((entry) => entry.target.classList.toggle('is-visible', entry.isIntersecting));
     }, { threshold: 0.5 });
-    observer.observe(butterfly);
+    butterflies.forEach((butterfly) => observer.observe(butterfly));
   }
 })();
