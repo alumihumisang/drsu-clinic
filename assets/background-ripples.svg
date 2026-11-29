@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none">
+  <!-- Lower-right quarters of concentric circles, centered beyond the corner. -->
+  <g stroke="#aa8dbb" stroke-width="1.2" stroke-linecap="round">
+    <path d="M260 0A260 260 0 0 1 0 260"/>
+    <path d="M310 0A310 310 0 0 1 0 310"/>
+    <path d="M360 0A360 360 0 0 1 0 360"/>
+    <path d="M410 0A410 410 0 0 1 0 410"/>
+    <path d="M460 0A460 460 0 0 1 0 460"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" fill="none">
+  <!-- Same leaf shapes as the portrait ornament, without its frame or fill. -->
+  <g stroke="#aa8dbb" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 104C18 89 21 77 28 65C36 49 49 36 65 27C76 21 85 18 98 16"/>
+    <path d="M21 84C12 81 8 73 12 64C20 68 24 75 21 84Z"/>
+    <path d="M25 72C25 62 32 57 42 58C39 67 34 72 25 72Z"/>
+    <path d="M31 59C22 56 18 49 21 40C30 44 34 51 31 59Z"/>
+    <path d="M40 47C42 38 50 35 59 38C53 45 47 49 40 47Z"/>
+    <path d="M50 37C43 31 42 24 47 17C54 23 56 30 50 37Z"/>
+    <path d="M65 27C70 21 78 23 84 29C76 33 70 33 65 27Z"/>
+    <path d="M84 19C86 11 95 8 104 10C100 17 93 21 84 19Z"/>
+    <path d="M21 84L14 69M25 72L37 61M31 59L24 45M40 47L54 40M50 37L48 23M65 27L78 28M84 19L98 12" stroke-width=".6" opacity=".55"/>
+  </g>
+</svg>

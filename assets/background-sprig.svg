@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 90" fill="none">
+  <!-- A low, gently arching sprig for horizontal areas of whitespace. -->
+  <g stroke="#aa8dbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 77C32 70 47 52 71 43C92 35 113 34 140 14"/>
+    <path d="M28 68C14 65 10 53 15 43C26 47 32 56 28 68Z"/>
+    <path d="M42 58C48 70 62 72 72 65C62 56 52 53 42 58Z"/>
+    <path d="M58 49C45 43 43 30 49 20C61 28 64 38 58 49Z"/>
+    <path d="M80 40C87 52 100 53 112 46C101 37 91 35 80 40Z"/>
+    <path d="M102 33C91 25 93 13 102 6C111 16 113 25 102 33Z"/>
+    <path d="M121 26C121 13 131 8 145 10C140 20 132 26 121 26Z"/>
+    <path d="M28 68L18 50M42 58L64 64M58 49L51 28M80 40L103 46M102 33L103 13M121 26L138 14" stroke-width=".55" opacity=".55"/>
+  </g>
+</svg>

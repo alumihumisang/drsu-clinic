@@ -88,4 +88,36 @@ footer{background:linear-gradient(110deg,#e8dceb,#f0e7f2 55%,#e2d6eb);border-top
   .contact-row{grid-template-columns:70px minmax(0,1fr);gap:10px}
   .footer-links{gap:8px 14px;font-size:11px}
 }
+/* Quiet ripples on the left, scattered botanical accents on the right. */
+.hero,.treatments,.doctor-section,.contact{position:relative;isolation:isolate}
+.hero::before,.hero::after,.treatments::after,.doctor-section::before,.doctor-section::after,.contact::before{content:"";position:absolute;z-index:-1;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.17;pointer-events:none;user-select:none}
+.hero::before{background-image:url("assets/background-sprig.svg");width:150px;height:62px;top:3px;right:calc((100% - 100vw)/2);transform:scaleX(-1)}
+.hero::after{bottom:4px;left:calc((100% - 100vw)/2)}
+.treatments::after{background-image:url("assets/background-leaf-cluster.svg");width:90px;height:76px;right:calc((100% - 100vw)/2);bottom:6px;transform:scaleX(-1)}
+.doctor-section::before{background-image:url("assets/background-sprig.svg");width:155px;height:60px;right:0;top:7px;transform:rotate(180deg);opacity:.18}
+.doctor-section::after{left:0;bottom:5px}
+.contact::before{left:calc((100% - 100vw)/2);top:6px}
+.treatments::before,.contact::after{content:"";position:absolute;z-index:-1;width:170px;height:170px;background:url("assets/background-leaves.svg") center/contain no-repeat;opacity:.22;pointer-events:none;user-select:none}
+.treatments::before{left:calc((100% - 100vw)/2);top:12px}
+.contact::after{right:calc((100% - 100vw)/2);bottom:8px;transform:rotate(180deg)}
+.hero::after,.treatments::before,.doctor-section::after,.contact::before{background-image:url("assets/background-ripples.svg");background-size:contain;background-position:left top;width:320px;height:320px;opacity:.18;-webkit-mask-image:linear-gradient(90deg,#000 25%,transparent 95%);mask-image:linear-gradient(90deg,#000 25%,transparent 95%)}
+.hero::after{width:350px;height:350px;opacity:.16}
+.doctor-section::after{width:280px;height:280px;opacity:.13}
+.contact::before{width:300px;height:300px;opacity:.16}
+@media(max-width:1100px){
+  .contact::after{width:110px;height:110px;opacity:.19}
+  .hero::after,.treatments::before,.doctor-section::after,.contact::before{width:240px;height:240px;opacity:.14}
+  .treatments::before{top:0}
+}
+@media(max-width:600px){
+  .hero::before,.doctor-section::after{display:none}
+  .hero::after{bottom:2px}
+  .treatments::after{width:50px;height:44px;bottom:3px;opacity:.15}
+  .doctor-section::before{width:95px;height:36px;top:2px;opacity:.15}
+  .contact::before{top:2px}
+  .hero::after,.treatments::before,.contact::before{width:170px;height:170px;opacity:.11;background-size:contain;-webkit-mask-image:linear-gradient(90deg,#000,transparent 85%);mask-image:linear-gradient(90deg,#000,transparent 85%)}
+  .contact::after{width:82px;height:50px;background-size:82px 82px;background-position:left top;opacity:.17}
+  .treatments::before{top:4px}
+  .contact::after{bottom:4px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.butterfly--treatments.is-visible,.butterfly--treatments.is-visible::before{animation:none}}

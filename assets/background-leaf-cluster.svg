@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 120" fill="none">
+  <!-- A shorter, upright cluster; all leaves remain unfilled. -->
+  <g stroke="#aa8dbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 112C32 88 39 68 47 48C52 36 54 23 57 9M40 68C53 63 63 53 71 42"/>
+    <path d="M34 91C16 87 10 73 16 57C30 65 38 77 34 91Z"/>
+    <path d="M37 80C49 77 60 83 65 95C49 99 40 91 37 80Z"/>
+    <path d="M45 53C31 50 23 37 27 22C42 29 49 39 45 53Z"/>
+    <path d="M54 29C48 17 54 7 67 3C70 17 64 25 54 29Z"/>
+    <path d="M58 58C58 44 66 34 81 33C79 46 70 55 58 58Z"/>
+    <path d="M34 91L20 67M37 80L57 92M45 53L31 30M54 29L63 10M58 58L75 39" stroke-width=".55" opacity=".55"/>
+  </g>
+</svg>
