@@ -50,7 +50,6 @@
   setExternalLink('map-link', content.mapUrl);
   setExternalLink('facebook-link', content.facebookUrl);
   setExternalLink('instagram-link', content.instagramUrl);
-  setExternalLink('instagram-footer', content.instagramUrl);
   if (content.notice.trim()) {
     byId('notice-text').textContent = content.notice;
     byId('notice').hidden = false;
@@ -102,8 +101,16 @@
   };
   window.addEventListener('scroll', syncBackToTop, { passive: true });
   syncBackToTop();
-  backToTop.addEventListener('click', () => {
-    document.querySelector('.brand').focus({ preventScroll: true });
+  backToTop.addEventListener('click', (event) => {
+    const homeLink = document.querySelector('.brand');
+    // Touch/mouse returns should not put a focus ring around the logo.
+    // Keyboard and assistive-technology activation still restore focus at the top.
+    if (event.detail === 0) {
+      homeLink.focus({ preventScroll: true });
+    } else {
+      homeLink.blur();
+      backToTop.blur();
+    }
     window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   });
   // Run the small flight scene only in view; CSS handles reduced-motion changes.

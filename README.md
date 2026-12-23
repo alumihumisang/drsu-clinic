@@ -8,7 +8,7 @@
 
 ## 更新內容
 
-修改 `content.js`：診所名稱、首頁標語、院長資訊、電話、地址、門診時間、官方 LINE、Facebook、Instagram、地圖連結、公告與療程清單。`facebookUrl` 控制 LINE 下方的粉絲專頁入口，留白時隱藏；`instagramUrl` 同時控制聯絡區與頁尾的 Instagram 連結，留白時隱藏這兩個入口。`notice` 留白時不顯示公告；未提供聯絡資訊時顯示待補，不會產生假的預約連結。
+修改 `content.js`：診所名稱、首頁標語、院長資訊、電話、地址、門診時間、官方 LINE、Facebook、Instagram、地圖連結、公告與療程清單。`facebookUrl` 控制 LINE 下方的粉絲專頁入口，留白時隱藏；`instagramUrl` 控制聯絡區的 Instagram 入口，留白時隱藏。`notice` 留白時不顯示公告；未提供聯絡資訊時顯示待補，不會產生假的預約連結。
 
 圖片來源為工作資料夾內提供的照片。Logo 與院長照片由 `content.js` 指定：`doctorImage` 為首頁全身照 `S__29081620_0.jpg`，`doctorAvatar` 為認識院長區的小頭像 `dr形像照.jpg`，發布時請一併上傳兩張圖片。學經歷依 `S__29081619_0.jpg` 轉錄共 16 項；頁面稱呼使用「院長」，資歷中的「主治醫師」「專科醫師」等正式職稱保留照片原文。
 
