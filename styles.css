@@ -39,21 +39,23 @@
 .butterfly::before{content:"";display:block;width:100%;height:100%;background:url("assets/butterfly.svg") center/contain no-repeat;transform-origin:50% 55%}
 .treatments .section-heading{position:relative}
 .treatment-heading>.eyebrow{width:fit-content}
-.butterfly-pair{position:absolute;right:4px;top:-56px;width:150px;height:72px;pointer-events:none;user-select:none}
-.butterfly--treatments{--tilt:-12deg;width:64px;height:58px;right:56px;top:12px;opacity:.65;transform:rotate(var(--tilt))}
-.butterfly--treatments.is-visible{animation:butterfly-drift 7s ease-in-out infinite}
-.butterfly--treatments.is-visible::before{animation:butterfly-flutter 3.5s ease-in-out infinite}
-@keyframes butterfly-drift{0%,100%{transform:translate(0,0) rotate(var(--tilt))}50%{transform:translate(3px,-5px) rotate(calc(var(--tilt) + 3deg))}}
-@keyframes butterfly-flutter{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.9)}}
-@media(max-width:600px){.butterfly-pair{right:0;top:-37px;width:110px;height:56px}.butterfly--treatments{width:46px;height:42px;right:40px;top:9px}}
-/* Soft lavender washes with warm-white breathing room. */
-body{background:
-  radial-gradient(ellipse 75% 620px at 100% 240px,#cdb2e15c 0%,#e0ccec26 43%,transparent 82%),
-  radial-gradient(ellipse 48% 450px at 72% 520px,#dec8e52b 0%,transparent 78%),
-  radial-gradient(ellipse 80% 720px at -10% 40%,#d6bde84d 0%,#e7d6f021 48%,transparent 85%),
-  radial-gradient(ellipse 60% 540px at 95% 70%,#ceb3e34d 0%,transparent 84%),
-  radial-gradient(ellipse 90% 760px at 15% 94%,#dcc1e538 0%,#ecddf01a 45%,transparent 86%),
-  linear-gradient(180deg,#fdfaf8 0%,#f3eaf8 28%,#fcf6fa 50%,#f1e7f7 76%,#f9f1f7 100%)}
+.treatments{padding-top:208px}
+.butterfly-pair{position:absolute;right:8px;top:-166px;width:340px;height:140px;pointer-events:none;user-select:none}
+.butterfly-pair .butterfly{--tilt:-12deg;--flight-time:7s;--flight-delay:0s;--flap-time:1.6s;opacity:.78;animation:butterfly-drift var(--flight-time) ease-in-out var(--flight-delay) infinite;animation-play-state:paused}
+.butterfly-pair .butterfly::before{animation:butterfly-flutter var(--flap-time) ease-in-out var(--flight-delay) infinite;animation-play-state:paused}
+.butterfly--treatments{width:96px;height:87px;left:40%;top:25px}
+.butterfly-pair .butterfly--small{--tilt:10deg;--flight-time:6s;--flight-delay:-2s;--flap-time:1.3s;width:58px;height:53px;left:5%;top:62px;opacity:.68}
+.butterfly-pair .butterfly--tiny{--tilt:-24deg;--flight-time:8s;--flight-delay:-4s;--flap-time:1.8s;width:44px;height:40px;left:82%;top:12px;opacity:.62}
+.butterfly-trails{position:absolute;inset:0;width:100%;height:100%;stroke:#8b689f;stroke-width:1.2;stroke-dasharray:4 8;stroke-linecap:round;opacity:.4;animation:butterfly-trail 5s linear infinite;animation-play-state:paused}
+.butterfly-pair.is-visible .butterfly,.butterfly-pair.is-visible .butterfly::before,.butterfly-pair.is-visible .butterfly-trails{animation-play-state:running}
+@keyframes butterfly-drift{0%,100%{transform:translate(0,0) rotate(var(--tilt))}25%{transform:translate(17px,-17px) rotate(calc(var(--tilt) + 13deg))}50%{transform:translate(-5px,-26px) rotate(calc(var(--tilt) - 8deg))}75%{transform:translate(-18px,-5px) rotate(calc(var(--tilt) + 5deg))}}
+@keyframes butterfly-flutter{0%,100%{transform:scaleX(1) rotate(-2deg)}50%{transform:scaleX(.58) rotate(3deg)}}
+@keyframes butterfly-trail{0%{stroke-dashoffset:0;opacity:.2}50%{opacity:.46}100%{stroke-dashoffset:-24;opacity:.2}}
+@media(max-width:600px){.treatments{padding-top:178px}.butterfly-pair{right:0;top:-148px;width:280px;max-width:100%;height:122px}.butterfly--treatments{width:78px;height:71px;top:28px}.butterfly-pair .butterfly--small{width:46px;height:42px;top:60px}.butterfly-pair .butterfly--tiny{width:34px;height:31px;top:18px}}
+/* Reference palette: lavender #C2B6F2 to peach #FDD7BF, no heavy texture filters. */
+:root{--muted:#56455f;--purple:#553d65}
+.treatment-number{color:#5b416c}
+body{background:linear-gradient(105deg,#c2b6f2 0%,#dcc6dd 50%,#fdd7bf 100%)}
 .site-header{background:#fcf8fbbf;border-bottom:0;backdrop-filter:blur(12px)}
 .brand-en{color:#5e496c}
 .nav-contact{background:#ffffff66;border-color:#d4c3de;border-radius:24px}
@@ -62,7 +64,7 @@ body{background:
 .hero .primary{border-radius:8px;background:linear-gradient(120deg,#ead5ed,#e1cfe9);box-shadow:0 8px 22px #87689c14}
 .hero .primary:hover{background:linear-gradient(120deg,#e0c3e5,#d8bfe2)}
 .hero-footnote{padding-left:16px;border-left:1px solid #baa4c8}
-.intro-strip{background:linear-gradient(105deg,#e4d5ee,#f8edf5 48%,#ead9f0);border-block:0;color:#6c547b}
+.intro-strip{background:linear-gradient(105deg,#d5c7f3,#f3dfdf 48%,#f8d5c4);border-block:0;color:#60496e}
 .treatments .section-heading{padding-bottom:26px;border-bottom:0}
 .filters button{background:#fffcff70}
 .filters button[aria-pressed="true"]{background:var(--purple)}
@@ -76,14 +78,14 @@ body{background:
 .doctor-title-block>.eyebrow{display:flex;align-items:center;gap:14px}
 .doctor-title-block>.eyebrow::before{content:"";width:36px;height:1px;flex-shrink:0;background:linear-gradient(90deg,#aa8cbd,transparent)}
 .doctor-details{border-left-color:#baa4c780}
-.doctor-signature{color:#9a7fab;display:flex;align-items:center;gap:24px}
+.doctor-signature{color:#77568b;display:flex;align-items:center;gap:24px}
 .doctor-signature::after{content:"";display:block;width:90px;max-width:25%;height:1px;background:#aa8dbb;opacity:.45;pointer-events:none}
-#credentials li{border-bottom-color:#baa4c759}
+#credentials li{border-bottom-color:#baa4c759;color:#594965}
 .contact-details{align-self:center;padding:10px 24px 20px;border:1px solid #d7c7e180;border-radius:24px;background:linear-gradient(140deg,#fffcffb3,#f8f2fc80);box-shadow:0 16px 45px #7e5b9410}
 .contact-row{grid-template-columns:76px minmax(0,1fr);gap:16px;border-bottom-color:#d7c7e180}
 .contact-row:last-child{border-bottom:0;padding-bottom:6px}
 /* Matching social entries; brand colors remain in the original icons. */
-.social-link{display:flex;align-items:center;gap:16px;width:180px;max-width:100%;min-height:70px;margin-top:25px;padding:12px 8px 14px 0;border-bottom:1px solid #cdb6dc;color:#75518b;transition:color .2s,border-color .2s}
+.social-link{display:flex;align-items:center;gap:20px;width:180px;max-width:100%;min-height:70px;margin-top:25px;padding:12px 8px 14px 0;border-bottom:1px solid #cdb6dc;color:#5e3c70;transition:color .2s,border-color .2s}
 .social-link ~ .social-link{margin-top:12px}
 .social-link:hover,.social-link:focus-visible{color:#503762;border-bottom-color:#8b68a0}
 .social-icon{display:block;width:40px;height:40px;flex:0 0 auto;object-fit:contain;mix-blend-mode:normal}
@@ -95,13 +97,7 @@ footer{background:transparent;border-top:0}
 .footer-links a:hover{color:#503762}
 .footer-links .social-icon{width:20px;height:20px;mix-blend-mode:normal}
 @media(max-width:600px){
-  body{background:
-    radial-gradient(ellipse 150% 760px at 120% 240px,#cdb2e152 0%,#e0ccec21 43%,transparent 84%),
-    radial-gradient(ellipse 110% 540px at 50% 750px,#dec8e526 0%,transparent 80%),
-    radial-gradient(ellipse 160% 1000px at -30% 40%,#d6bde845 0%,#e7d6f01a 48%,transparent 85%),
-    radial-gradient(ellipse 140% 800px at 120% 70%,#ceb3e345 0%,transparent 84%),
-    radial-gradient(ellipse 170% 1000px at -10% 94%,#dcc1e533 0%,transparent 86%),
-    linear-gradient(180deg,#fdfaf8,#f3eaf8 28%,#fcf6fa 50%,#f1e7f7 76%,#f9f1f7)}
+  body{background:linear-gradient(95deg,#c2b6f2 0%,#dcc6dd 50%,#fdd7bf 100%)}
   .nav-contact{padding-inline:12px}
   .treatments .section-heading{padding-bottom:20px}
   .treatment-item{padding-inline:4px}
@@ -131,7 +127,7 @@ footer{background:transparent;border-top:0}
   .contact::after{width:82px;height:50px;background-size:82px 82px;background-position:left top;opacity:.17}
   .contact::after{bottom:4px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.butterfly--treatments.is-visible,.butterfly--treatments.is-visible::before{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.butterfly-pair .butterfly,.butterfly-pair .butterfly::before,.butterfly-trails{animation:none}.butterfly-pair .butterfly{transform:rotate(var(--tilt))}.butterfly-trails{opacity:.25}}
 
 /* Readable type: the smallest copy is 15px (previous credentials were 13px). */
 html{overflow-x:clip}

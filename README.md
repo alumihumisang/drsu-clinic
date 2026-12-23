@@ -1,6 +1,6 @@
 # 電眼美人診所｜一頁式網站
 
-淡紫色與暖白色漸層的響應式網站，搭配柔和光暈、葉枝照片框與輕柔蝴蝶動態。使用原生 HTML、CSS、JavaScript，無須安裝套件或執行建置。
+薰衣草紫（#C2B6F2）至蜜桃色（#FDD7BF）漸層的響應式網站，搭配葉枝照片框、一大兩小的蝴蝶與虛線飛行軌跡。動畫僅在區塊可見時播放，並支援系統的減少動態效果設定。使用原生 HTML、CSS、JavaScript，無須安裝套件或執行建置。
 
 ## 預覽
 
@@ -8,7 +8,7 @@
 
 ## 更新內容
 
-修改 `content.js`：診所名稱、首頁標語、院長資訊、電話、地址、門診時間、官方 LINE、Instagram、地圖連結、公告與療程清單。`instagramUrl` 同時控制聯絡區與頁尾的 Instagram 連結；留白時會隱藏這兩個入口。`notice` 留白時不顯示公告；未提供聯絡資訊時顯示待補，不會產生假的預約連結。
+修改 `content.js`：診所名稱、首頁標語、院長資訊、電話、地址、門診時間、官方 LINE、Facebook、Instagram、地圖連結、公告與療程清單。`facebookUrl` 控制 LINE 下方的粉絲專頁入口，留白時隱藏；`instagramUrl` 同時控制聯絡區與頁尾的 Instagram 連結，留白時隱藏這兩個入口。`notice` 留白時不顯示公告；未提供聯絡資訊時顯示待補，不會產生假的預約連結。
 
 圖片來源為工作資料夾內提供的照片。Logo 與院長照片由 `content.js` 指定：`doctorImage` 為首頁全身照 `S__29081620_0.jpg`，`doctorAvatar` 為認識院長區的小頭像 `dr形像照.jpg`，發布時請一併上傳兩張圖片。學經歷依 `S__29081619_0.jpg` 轉錄共 16 項；頁面稱呼使用「院長」，資歷中的「主治醫師」「專科醫師」等正式職稱保留照片原文。
 
@@ -46,3 +46,5 @@ Git 遠端儲存庫為 `https://github.com/alumihumisang/drsu-clinic.git`。本�
 `assets/line-app.png` 為 [LINE 官方品牌資源頁](https://www.line.me/en/logo) 提供的 `LINE_APP_iOS.zip` 內之 `LINE_APP_iOS.png` 原檔，未重新繪製或變色。網頁以 40 × 40 CSS px 顯示，保留圖示周圍空間，不對圖示加動畫或特效。商標權屬 LY Corporation，使用時須遵循官方品牌規範。
 
 `assets/instagram-glyph.png` 取自 [Meta 官方 Instagram 品牌資源頁](https://www.meta.com/brand/resources/instagram/instagram-brand/) 於 2026-11-20 提供的 `IG_brand_asset_pack_2023.zip`，來源檔案為 `01 Static Glyph/01 Gradient Glyph/Instagram_Glyph_Gradient.png`。僅等比例縮小至 128 × 128，保留官方色彩與造型；商標權屬 Instagram / Meta，使用時須遵循官方品牌規範。
+
+`assets/Facebook_Logo_Primary.png` 取自 [Meta 官方 Facebook 品牌資源頁](https://www.meta.com/brand/resources/facebook/logo/) 於 2026-12-24 下載的 `Facebook-Brand-Asset-Pack.zip`，來源為 `Logo/Primary Logo/Facebook_Logo_Primary.png`，原檔未修改。以 40 × 40 CSS px 顯示，保留藍色圓形與白色 f，不加陰影或動畫；商標權屬 Meta，使用時須遵循官方品牌規範。

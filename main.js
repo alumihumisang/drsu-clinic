@@ -48,6 +48,7 @@
   const hasLine = setExternalLink('line-link', content.lineUrl);
   byId('booking-pending').hidden = hasLine || Boolean(content.phone);
   setExternalLink('map-link', content.mapUrl);
+  setExternalLink('facebook-link', content.facebookUrl);
   setExternalLink('instagram-link', content.instagramUrl);
   setExternalLink('instagram-footer', content.instagramUrl);
   if (content.notice.trim()) {
@@ -105,12 +106,12 @@
     document.querySelector('.brand').focus({ preventScroll: true });
     window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   });
-  // Animate each decorative butterfly only while it is visible.
-  const butterflies = document.querySelectorAll('.butterfly--treatments');
-  if (butterflies.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Run the small flight scene only in view; CSS handles reduced-motion changes.
+  const butterflyScene = document.querySelector('.butterfly-pair');
+  if (butterflyScene && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => entry.target.classList.toggle('is-visible', entry.isIntersecting));
-    }, { threshold: 0.5 });
-    butterflies.forEach((butterfly) => observer.observe(butterfly));
+    }, { threshold: 0.1 });
+    observer.observe(butterflyScene);
   }
 })();
