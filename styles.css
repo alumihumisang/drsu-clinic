@@ -157,6 +157,8 @@ body{font-size:17px}
 .site-header{gap:30px;padding-block:22px}
 #clinic-logo{width:240px;height:auto;mix-blend-mode:normal}
 .footer-inner{flex-wrap:wrap}
+.footer-end{align-self:flex-end}
+.footer-inner .footer-since{font-family:Georgia,serif;font-size:15px;letter-spacing:2px;margin-top:6px;color:var(--purple)}
 footer{padding-bottom:110px}
 .back-to-top{position:fixed;right:max(24px,env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom));z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:68px;height:68px;padding:0;border:0;border-radius:50%;background:radial-gradient(ellipse at 28% 20%,#ffffffed 0%,#ffffff66 25%,transparent 58%),linear-gradient(145deg,#fffafbbf,#e4d7f1b3 65%,#dac6eb99);box-shadow:0 6px 22px #77538924,inset 3px 4px 10px #ffffff8c,inset -3px -5px 12px #b69ac42b;color:#60476f;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .back-to-top svg{width:26px;height:26px}
@@ -190,7 +192,7 @@ footer{padding-bottom:110px}
   .contact-row{grid-template-columns:76px minmax(0,1fr);gap:12px}
   .contact-row>span{letter-spacing:0}
   .footer-inner{flex-direction:column;gap:24px}
-  .footer-end{max-width:none;text-align:left}
+  .footer-end{max-width:none;text-align:right}
   .footer-links{justify-content:flex-start}
   #clinic-logo{width:220px}
   .back-to-top{right:max(12px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));width:60px;height:60px}
