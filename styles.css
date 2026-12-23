@@ -149,7 +149,10 @@ body{font-size:17px}
 #address{white-space:normal}
 .contact-details{min-width:0}
 .social-link{width:215px}
-.brand{flex-shrink:0}
+.brand{position:relative;flex-shrink:0}
+.site-header .brand,.site-header .brand:focus,.site-header .brand:focus-visible,.site-header .brand:active,.site-header .brand-logo{border:0;outline:0;box-shadow:none;-webkit-tap-highlight-color:transparent}
+/* Keep a keyboard focus cue without drawing a box around the logo. */
+.site-header .brand:focus-visible::after{content:"";position:absolute;left:26%;right:4%;bottom:-6px;height:2px;border-radius:2px;background:#75518b;pointer-events:none}
 .brand-logo{width:260px;height:auto}
 .site-header{gap:30px;padding-block:22px}
 #clinic-logo{width:240px;height:auto;mix-blend-mode:normal}
