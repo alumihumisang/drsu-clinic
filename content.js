@@ -4,7 +4,7 @@ window.clinicContent = {
   englishName: 'DR. SU',
   tagline: '讓美，回到自己的節奏。',
   introduction: '從理解您的期待開始，找到屬於您的美麗。',
-  logo: 'S__29081618_0.jpg',
+  logo: 'assets/clinic-logo.svg', // 從診所 AI 原檔匯出的向量 Logo
   doctorImage: 'S__29081620_0.jpg', // 首頁全身照
   doctorAvatar: 'dr形像照.jpg', // 認識院長區的小頭像
   doctorName: '蘇惠珍',

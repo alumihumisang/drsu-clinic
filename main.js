@@ -18,6 +18,8 @@
   byId('doctor-avatar').alt = `${content.doctorName}院長頭像`;
   byId('clinic-logo').src = content.logo;
   byId('clinic-logo').alt = `${content.name} Logo`;
+  byId('header-logo').src = content.logo;
+  byId('header-logo').alt = `${content.englishName} ${content.name}`;
   byId('year').textContent = new Date().getFullYear();
   content.credentials.forEach((credential) => {
     const li = document.createElement('li');
@@ -92,6 +94,17 @@
     byId('filters').append(button);
   });
   renderTreatments('全部療程');
+  // A fixed, keyboard-accessible return control, visible after scrolling.
+  const backToTop = byId('back-to-top');
+  const syncBackToTop = () => {
+    backToTop.hidden = window.scrollY < 320;
+  };
+  window.addEventListener('scroll', syncBackToTop, { passive: true });
+  syncBackToTop();
+  backToTop.addEventListener('click', () => {
+    document.querySelector('.brand').focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  });
   // Animate each decorative butterfly only while it is visible.
   const butterflies = document.querySelectorAll('.butterfly--treatments');
   if (butterflies.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
